@@ -1,0 +1,10 @@
+{
+  "$schema": "https://raw.githubusercontent.com/thekingofspace/playtest-hub/main/schema/game.schema.json",
+  "schema": 1,
+  "name": "Minor Breach",
+  "description": "A zero gravity horror game for you and your crew: vote on a destination, dock your shuttle and pull yourself through what is left of the station.",
+  "version": "0.1.0",
+  "icon": "icon.png",
+  "notes": "First test build. Please try: pressing a button to vote for a map, launching and docking, the airlock levers, climbing along the handholds, and playing together over Steam or by IP address with voice chat. There is no monster yet, and no sounds besides voices.",
+  "linux": { "asset": "minor-breach-{version}-linux.tar.gz", "exe": "minor-breach-linux/minor-breach" }
+}
