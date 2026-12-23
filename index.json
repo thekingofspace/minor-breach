@@ -3,9 +3,9 @@
   "schema": 1,
   "name": "Minor Breach",
   "description": "A zero gravity horror game for you and your crew: vote on a destination, dock your shuttle and pull yourself through what is left of the station.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "icon": "icon.png",
-  "notes": "Now for Windows too. Please try: starting it on Windows, playing together over Steam or by IP address with voice chat, pulling the levers and letting go (your view should stay where it was), the new airlock, and climbing around the shuttle. Tell us if anything pops in after the loading screen opens. There is no monster yet, and no sounds besides voices.",
+  "notes": "The game has sound now, and music on the title screen. Please listen for anything too loud, too quiet or out of place. Also new: T throws what you carry or the tool in your hand (push to talk moved to B), and W A S D paddle you very slowly when nothing is in reach. Please all update before you play together. There is no monster yet.",
   "windows": { "asset": "minor-breach-{version}-windows.zip", "exe": "minor-breach-windows/minor-breach.exe" },
   "linux": { "asset": "minor-breach-{version}-linux.tar.gz", "exe": "minor-breach-linux/minor-breach" }
 }
